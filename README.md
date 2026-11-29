@@ -1,4 +1,4 @@
-# sistema_de_locadora
+# Sistema de Locadora de Veículos (POO em PHP)
 
 AUTORIA POR INTEGRANTE:
 - [Heitor Passos Ferreira - 2026016090037]: responsável por Item.php e ItemIndisponivelException.php
