@@ -1,5 +1,11 @@
 <?php
 
+/**
+ * Arquivo: index.php
+ * Responsável: Kenttonny (RA 2026106090029)
+ * Descrição: arquivo principal para execução do sistema.
+ */
+
 require_once 'Veiculo.php';
 require_once 'VeiculoIndisponivelException.php';
 require_once 'Carro.php';
