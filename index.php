@@ -31,7 +31,7 @@ $locadora->adicionarVeiculo($caminhonete);
 
 $moto->registrarKmRodados(850);
 
-echo "<h2>Teste de Polimorfismo</h2>";
+echo "<h2>Locadora de Veículos</h2>";
 
 foreach ($locadora->listarVeiculos() as $veiculo) {
     echo $veiculo->getTipo() . " " . $veiculo->getModelo()
