@@ -1,4 +1,10 @@
 <?php
+/**
+ * Classe: Caminhonete
+ * Autora: Talia Rillari Queiroz da Costa
+ * RA: 2026106090034
+ * Descrição: representa um veículo do tipo caminhonete na locadora.
+ */
 require_once 'Veiculo.php';
 
 class Caminhonete extends Veiculo
