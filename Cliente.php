@@ -1,5 +1,10 @@
 <?php
-
+/**
+ * Classe: Cliente
+ * Autora: Talia Rillari Queiroz da Costa
+ * RA: 2026106090034
+ * Descrição: representa a pessoa que aluga veículos na locadora.
+ */
 class Cliente
 {
     private string $nome;
