@@ -1,7 +1,7 @@
 <?php
 /**
  * Classe: Veiculo (abstrata)
- * Responsável: Heitor Passos Ferreira (RA: 2026016090037)
+ * Responsável: Heitor Passos Ferreira (RA: 2026106090037)
  * Descrição: contrato comum de qualquer veículo da locadora.
  */
 abstract class Veiculo
